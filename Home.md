@@ -23,6 +23,6 @@ So far, this is nothing particularly extraordinary. Most languages have scoping 
 
 Scopes fit very well into a prototype-oriented mindset, and the idea of scopes inheriting from enclosing scopes comes free with the generalized notion of object inheritance. Scope inheritance cannot be expressed in terms of class inheritance, as scopes are instances, not classes in and of themselves.
 
-Tutorial: (Coming soon)
+Tutorial: http://mercerenies.github.io/latitude/tutorial/
 
-*Note: Until the tutorial is completed, feel free to check out the [language specification](http://mercerenies.github.io/latitude/), which provides an overview of the features available.*
+*Note: Until the tutorial is completed, feel free to check out the [language specification](http://mercerenies.github.io/latitude/spec/), which provides an overview of the features available.*
