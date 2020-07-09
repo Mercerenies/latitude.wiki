@@ -25,4 +25,4 @@ Scopes fit very well into a prototype-oriented mindset, and the idea of scopes i
 
 Tutorial: (Coming soon)
 
-*Note: Until the tutorial is completed, feel free to check out the [language specification](https://github.com/Mercerenies/latitude/tree/master/spec), which provides an overview of the features available.*
+*Note: Until the tutorial is completed, feel free to check out the [language specification](http://mercerenies.github.io/latitude/), which provides an overview of the features available.*
